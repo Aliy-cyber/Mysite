@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anvar Husanov | Portfolio</title>
+  <meta name="description" content="Anvar Husanov - Professional Website and Telegram Bot Developer portfolio. Modern full-stack and automation solutions.">
+  <meta name="keywords" content="Anvar Husanov, portfolio, web developer, telegram bot, python, javascript, nodejs, html, css">
+  <meta name="author" content="Anvar Husanov">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="anvar_husanov.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+        <span class="logo-text">ANVAR HUSANOV</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active" data-translate="nav.home">Bosh sahifa</a>
+        <a href="#services" class="nav-link" data-translate="nav.services">Xizmatlar</a>
+        <a href="#projects" class="nav-link" data-translate="nav.projects">Loyihalar</a>
+        <a href="#contact" class="nav-link" data-translate="nav.contact">Bog'lanish</a>
+      </nav>
+
+      <!-- Action Area: Lang, CTA -->
+      <div class="nav-actions">
+        <!-- Language Selector -->
+        <div class="lang-dropdown" id="langDropdown">
+          <button class="lang-dropdown-btn">
+            <span class="current-lang-text">UZ</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown-content">
+            <button data-lang="uz">UZ</button>
+            <button data-lang="ru">RU</button>
+            <button data-lang="en">EN</button>
+          </div>
+        </div>
+
+        <!-- Contact CTA Button -->
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-translate="nav.cta">Murojaat</a>
+
+        <!-- Mobile Menu Toggle (Hamburger) -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-container">
+        <!-- Left: Introduction -->
+        <div class="hero-content">
+          <div class="hero-badge" data-translate="hero.badge">
+            🚀 Xush kelibsiz!
+          </div>
+          <h1 class="hero-title">
+            <span class="greeting" data-translate="hero.greeting">Salom, Men</span>
+            <span class="name">Anvar Husanov</span>
+          </h1>
+          
+          <!-- Static Roles -->
+          <div class="hero-roles">
+            <div class="hero-role"><i class="fa-solid fa-layer-group"></i> Full-Stack Web Developer</div>
+            <div class="hero-role"><i class="fa-brands fa-telegram"></i> Telegram Bot Expert</div>
+            <div class="hero-role"><i class="fa-solid fa-bolt"></i> Vibe Coder</div>
+          </div>
+
+          <p class="hero-description" id="heroDesc" data-translate="hero.welcome">
+            Bizneslarni avtomatlashtirishga va individual veb-dasturlash hamda professional Telegram botlar orqali internetda kuchli brend yaratishga yordam beraman.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-translate="hero.cta_projects">Loyihalarim</a>
+            <a href="#contact" class="btn btn-outline" data-translate="hero.cta_contact">Bog'lanish</a>
+          </div>
+
+          <!-- Socials -->
+          <div class="hero-socials">
+            <a href="https://t.me/Anvar_Husanov" target="_blank" aria-label="Telegram" class="social-link"><i class="fab fa-telegram"></i></a>
+            <a href="https://github.com/Aliy-cyber" target="_blank" aria-label="GitHub" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/anvar-husanov" target="_blank" aria-label="LinkedIn" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:anvarhusanov99@gmail.com" aria-label="Email" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Right: Animated Photo Frame -->
+        <div class="hero-image-wrapper">
+          <div class="image-bg-glow"></div>
+          <div class="image-frame">
+            <img src="anvar_husanov.jpg" alt="Anvar Husanov" class="hero-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-translate="services.title">Xizmatlar</h2>
+          <p class="section-subtitle" data-translate="services.subtitle">Siz uchun nimalar qila olaman?</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Web Dev Card -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3 class="service-title" data-translate="services.web_title">Veb-saytlar Yaratish</h3>
+            <p class="service-desc" data-translate="services.web_desc">
+              Brendingiz uchun moslashtirilgan, tezkor va zamonaviy Frontend va Backend dasturlash xizmatlari. Har qanday qurilma uchun to'liq moslashuvchan dizayn (Responsive).
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> SPA (Single Page App) & Multi-page</li>
+              <li><i class="fas fa-check-circle"></i> Admin panellar va boshqaruv tizimlari</li>
+              <li><i class="fas fa-check-circle"></i> SEO optimallashtirilgan kod</li>
+            </ul>
+          </div>
+
+          <!-- Telegram Bot Dev Card -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-brands fa-telegram"></i>
+            </div>
+            <h3 class="service-title" data-translate="services.bot_title">Telegram Botlar Yaratish</h3>
+            <p class="service-desc" data-translate="services.bot_desc">
+              Bizneslar, o'quv markazlari, sport zallari va krypto/to'lov tizimlari uchun murakkab matematik va moliyaviy kalkulyatorli aqlli avtomatlashtirilgan botlar.
+            </p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> AI va NLP (Tabiiy til) integratsiyasi</li>
+              <li><i class="fas fa-check-circle"></i> To'lov tizimlari (Click, Payme va hk.)</li>
+              <li><i class="fas fa-check-circle"></i> Avtomatlashtirilgan ma'lumotlar bazasi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-translate="projects.title">Loyihalar</h2>
+          <p class="section-subtitle" data-translate="projects.subtitle">Yaqinda amalga oshirilgan ishlar</p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all" data-translate="projects.filter_all">Barchasi</button>
+          <button class="filter-btn" data-filter="web" data-translate="projects.filter_web">Veb-saytlar</button>
+          <button class="filter-btn" data-filter="bot" data-translate="projects.filter_bot">Telegram botlar</button>
+        </div>
+
+        <!-- Projects grid (Rendered dynamically by script.js) -->
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-translate="contact.title">Bog'lanish</h2>
+          <p class="section-subtitle" data-translate="contact.subtitle">Savollaringiz bormi? Keling, gaplashamiz!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details -->
+          <div class="contact-info">
+            <h3 class="info-title" data-translate="contact.info_title">Muloqot Ma'lumotlari</h3>
+            
+            <div class="info-item">
+              <span class="info-icon"><i class="fas fa-phone-alt"></i></span>
+              <div class="info-details">
+                <span>Telefon raqam</span>
+                <a href="tel:+998937635010">+998 (93) 763-50-10</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon"><i class="fas fa-envelope"></i></span>
+              <div class="info-details">
+                <span>Email manzil</span>
+                <a href="mailto:anvarhusanov99@gmail.com">anvarhusanov99@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon"><i class="fab fa-telegram-plane"></i></span>
+              <div class="info-details">
+                <span>Telegram</span>
+                <a href="https://t.me/Anvar_Husanov" target="_blank">@Anvar_Husanov</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon"><i class="fab fa-linkedin-in"></i></span>
+              <div class="info-details">
+                <span>LinkedIn</span>
+                <a href="https://www.linkedin.com/in/anvar-husanov" target="_blank">linkedin.com/in/anvar-husanov</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon"><i class="fab fa-github"></i></span>
+              <div class="info-details">
+                <span>GitHub</span>
+                <a href="https://github.com/Aliy-cyber" target="_blank">github.com/Aliy-cyber</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-wrapper">
+            <h3 class="form-title" data-translate="contact.form_title">Xabar Yuborish</h3>
+            
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <input type="text" id="formName" required placeholder=" ">
+                <label for="formName" data-translate="contact.form_name">Ismingiz</label>
+              </div>
+
+              <div class="form-group">
+                <input type="text" id="formContact" required placeholder=" ">
+                <label for="formContact" data-translate="contact.form_contact">Telegram user yoki Telefon raqam</label>
+              </div>
+
+              <div class="form-group">
+                <textarea id="formMessage" required placeholder=" " rows="5"></textarea>
+                <label for="formMessage" data-translate="contact.form_msg">Xabaringiz</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">
+                <span class="btn-text" data-translate="contact.form_send">Xabarni Yuborish</span>
+                <span class="btn-spinner"><i class="fas fa-spinner fa-spin"></i></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+          <span class="logo-text">ANVAR HUSANOV</span>
+        </a>
+        <p class="footer-tagline">Clean code. Perfect automation. Scalable solutions.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home" data-translate="nav.home">Bosh sahifa</a>
+        <a href="#services" data-translate="nav.services">Xizmatlar</a>
+        <a href="#projects" data-translate="nav.projects">Loyihalar</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright" data-translate="footer.copy">&copy; 2026 Anvar Husanov. Barcha huquqlar himoyalangan.</p>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+          <i class="fas fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK-CONTACT MENU -->
+  <div class="floating-container">
+    <div class="floating-menu" id="floatingContactMenu">
+      <a href="tel:+998937635010" class="floating-item phone" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+      <a href="https://t.me/Anvar_Husanov" target="_blank" class="floating-item telegram" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+      <a href="mailto:anvarhusanov99@gmail.com" class="floating-item email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+    <button class="floating-toggle" id="floatingMenuToggle" aria-label="Quick Contacts">
+      <i class="fas fa-comment-dots"></i>
+    </button>
+  </div>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div class="modal-backdrop" id="projectModal">
+    <div class="modal-container">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="modal-content">
+        <!-- Image Slider Container -->
+        <div class="modal-gallery">
+          <div class="slider-wrapper">
+            <div class="slider-slides" id="sliderSlides"></div>
+            <button class="slider-btn prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+          </div>
+          <!-- Slider Dots -->
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+
+        <!-- Project Info Text -->
+        <div class="modal-info">
+          <div class="modal-header-info">
+            <span class="modal-category-badge" id="modalCategory">Website</span>
+            <h3 class="modal-project-title" id="modalTitle">Project Title</h3>
+          </div>
+
+          <div class="modal-body-info">
+            <!-- Client & Goals -->
+            <div class="modal-section-info">
+              <h4 class="modal-section-title"><i class="fa-solid fa-bullseye"></i> <span data-translate="modal.goals">Mijoz va Maqsadlar</span></h4>
+              <p id="modalGoals">Goals text...</p>
+            </div>
+
+            <!-- Challenges -->
+            <div class="modal-section-info">
+              <h4 class="modal-section-title"><i class="fa-solid fa-triangle-exclamation"></i> <span data-translate="modal.challenges">Qiyinchiliklar</span></h4>
+              <p id="modalChallenges">Challenges text...</p>
+            </div>
+
+            <!-- Solution -->
+            <div class="modal-section-info">
+              <h4 class="modal-section-title"><i class="fa-solid fa-circle-check"></i> <span data-translate="modal.solution">Yechim</span></h4>
+              <p id="modalSolution">Solution text...</p>
+            </div>
+
+            <!-- Results -->
+            <div class="modal-section-info">
+              <h4 class="modal-section-title"><i class="fa-solid fa-chart-line"></i> <span data-translate="modal.results">Natija</span></h4>
+              <p id="modalResults">Results text...</p>
+            </div>
+
+            <!-- Tech Stack Tags -->
+            <div class="modal-section-info">
+              <h4 class="modal-section-title"><i class="fa-solid fa-laptop-code"></i> <span data-translate="modal.tech">Texnologiyalar</span></h4>
+              <div class="modal-tags" id="modalTechTags"></div>
+            </div>
+
+            <!-- Live Link button -->
+            <div class="modal-section-info" style="margin-top: 10px;">
+              <a href="#" target="_blank" class="btn btn-primary" id="modalLiveLink" style="width: 100%;">
+                <i class="fas fa-external-link-alt"></i> <span id="modalLiveLinkText">Loyihaga o'tish</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Code -->
+  <script src="script.js?v=2"></script>
+</body>
+</html>
